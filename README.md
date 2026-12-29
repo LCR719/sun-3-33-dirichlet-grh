@@ -1,8 +1,10 @@
 # Sun’s Conjecture 3.33 under Dirichlet GRH
 
-**Luminarch** · 29 December 2026
+**Lumen C. Rayne** · 29 December 2026
 
-*This note marks the 14th anniversary of Zhi-Wei Sun’s Conjecture 3.33, which he dated 29 December 2012.*
+*Written on the 14th anniversary of Zhi-Wei Sun’s Conjecture 3.33 (29 December 2012).*
+
+[**Read the paper in English (PDF)**](Sun333.pdf) · [中文稿 (PDF)](Sun333-zh.pdf) · [Python verification](Sun333_check.py)
 
 **Can a nonsquare look like a square modulo every prime between $n$ and $2n$?**
 
@@ -10,7 +12,7 @@ Assuming the generalized Riemann hypothesis for Dirichlet $L$-functions, the ans
 
 This AI-assisted draft gives a conditional argument for all four assertions of [Zhi-Wei Sun’s Conjecture 3.33, p. 17](https://arxiv.org/pdf/1211.1588v29#page=17). It has not been peer reviewed or formally verified. No claim of priority is made. Corrections and references to earlier proofs are welcome.
 
-[中文证明（两页 PDF）](Sun333.pdf) · [Python verification](Sun333_check.py) · [Sun’s MathOverflow question on part (ii)](https://mathoverflow.net/questions/332147)
+[Sun’s MathOverflow question on part (ii)](https://mathoverflow.net/questions/332147)
 
 ## The four assertions
 
