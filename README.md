@@ -40,8 +40,7 @@ Since $t>11$, we have $\log |D|\le t+\log 8<6t/5$ and $1/(2\pi)+3/t<4/9$. The se
 Set $L=\log(2n)$. The integral over the interval is at least $n/L$. Combining the two error bounds and using $3(1+\sqrt{2})/4<2$ gives
 
 $$
-2\big(P_\varepsilon(2n)-P_\varepsilon(n)\big)
-> \frac{n}{L}-2\sqrt{n}\,L
+2\big(P_\varepsilon(2n)-P_\varepsilon(n)\big)> \frac{n}{L}-2\sqrt{n}\,L
 =\frac{\sqrt{n}}{L}\big(\sqrt{n}-2L^2\big)>0.
 $$
 
