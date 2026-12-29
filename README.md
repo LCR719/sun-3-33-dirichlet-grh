@@ -1,5 +1,9 @@
 # Sun’s Conjecture 3.33 under Dirichlet GRH
 
+**Luminarch** · 29 December 2026
+
+*This note marks the 14th anniversary of Zhi-Wei Sun’s Conjecture 3.33, which he dated 29 December 2012.*
+
 **Can a nonsquare look like a square modulo every prime between $n$ and $2n$?**
 
 Assuming the generalized Riemann hypothesis for Dirichlet $L$-functions, the answer is **no**. For example, $10$ is a square modulo $13$ because $6^2\equiv10\pmod{13}$, but it is a nonsquare modulo $11$.
@@ -40,7 +44,7 @@ Since $t>11$, we have $\log |D|\le t+\log 8<6t/5$ and $1/(2\pi)+3/t<4/9$. The se
 Set $L=\log(2n)$. The integral over the interval is at least $n/L$. Combining the two error bounds and using $3(1+\sqrt{2})/4<2$ gives
 
 $$
-2\big(P_\varepsilon(2n)-P_\varepsilon(n)\big)> \frac{n}{L}-2\sqrt{n}\,L
+2\big(P_\varepsilon(2n)-P_\varepsilon(n)\big) > \frac{n}{L}-2\sqrt{n}\cdot L
 =\frac{\sqrt{n}}{L}\big(\sqrt{n}-2L^2\big)>0.
 $$
 
